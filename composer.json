@@ -1,0 +1,16 @@
+{
+  "name": "openemr/plugin-example",
+  "type": "openemr-plugin",
+  "autoload": {
+    "psr-4": {
+      "OpenEMR\\PluginExample\\": "src/"
+    }
+  },
+  "extra": {
+    "openemr-plugin": {
+      "bootstraps": [
+        "OpenEMR\\PluginExample\\Bootstrap"
+      ]
+    }
+  }
+}
