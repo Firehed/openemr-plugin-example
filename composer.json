@@ -12,5 +12,21 @@
         "OpenEMR\\PluginExample\\Bootstrap"
       ]
     }
+  },
+  "require": {
+    "openemr/plugin-interfaces": "@dev"
+  },
+  "repositories": [{
+    "name": "plugin-interfaces",
+    "type": "path",
+    "url": "../plugin-interfaces"
+  }],
+  "require-dev": {
+    "phpstan/phpstan": "^2.2",
+    "phpstan/phpstan-strict-rules": "^2.0",
+    "phpstan/phpstan-deprecation-rules": "^2.0"
+  },
+  "scripts": {
+    "phpstan": "phpstan analyze"
   }
 }
