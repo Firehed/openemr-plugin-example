@@ -3,7 +3,9 @@ includes:
     - vendor/phpstan/phpstan-deprecation-rules/rules.neon
 
 parameters:
+    excludePaths:
+        - vendor
     level: max
     paths:
-        - src
+        - .
     treatPhpDocTypesAsCertain: false
